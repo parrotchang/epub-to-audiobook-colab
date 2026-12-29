@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Generated audiobook artifacts & user ebooks
+*.epub
+*.mp3
+*.m4b
+*.m4a
+*.wav
+*.zip
+*.part
+audiobook_work/
+files.txt
+chapters.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
