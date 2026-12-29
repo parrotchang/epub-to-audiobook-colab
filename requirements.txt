@@ -1,0 +1,8 @@
+# Python dependencies for epub-to-audiobook-colab
+# Note: FFmpeg is a required system binary (preinstalled on most Google Colab runtimes).
+edge-tts
+ebooklib
+beautifulsoup4
+nest_asyncio
+mutagen
+pillow
